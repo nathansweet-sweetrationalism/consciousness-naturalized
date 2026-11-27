@@ -1,10 +1,12 @@
 cff-version: 1.2.0
 message: "Cite this archived version by its DOI; consult the canonical Sweet Rationalism webpage for current corrections."
 type: article
+repository-code: "https://github.com/nathansweet-sweetrationalism/consciousness-naturalized"
 title: "Consciousness Naturalized: A Falsifiable Substrate-Agnostic Consciousness Theory"
 authors:
   - family-names: Sweet
     given-names: Nathan
+    orcid: "https://orcid.org/0009-0005-2364-0312"
 url: "https://sweetrationalism.com/articles/consciousness/consciousness-naturalized-a-falsifiable-substrate-agnostic-consciousness-theory-ai-biology/"
 doi: "10.5281/zenodo.24119682"
 version: "1.1.0"
