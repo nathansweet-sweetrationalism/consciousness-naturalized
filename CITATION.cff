@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Cite this archived version by its DOI; consult the canonical Sweet Rationalism webpage for current corrections."
-type: article
+type: software
 repository-code: "https://github.com/nathansweet-sweetrationalism/consciousness-naturalized"
 title: "Consciousness Naturalized: A Falsifiable Substrate-Agnostic Consciousness Theory"
 authors:
@@ -15,3 +15,12 @@ abstract: >-
   theories under shared operational, empirical and formal constraints;
   proposed organizational and thermodynamic tests do not establish a
   phenomenal identity theorem.
+preferred-citation:
+  type: article
+  title: "Consciousness Naturalized: A Falsifiable Substrate-Agnostic Consciousness Theory"
+  authors:
+    - family-names: Sweet
+      given-names: Nathan
+      orcid: "https://orcid.org/0009-0005-2364-0312"
+  doi: "10.5281/zenodo.24119682"
+  url: "https://sweetrationalism.com/articles/consciousness/consciousness-naturalized-a-falsifiable-substrate-agnostic-consciousness-theory-ai-biology/"
