@@ -6,7 +6,7 @@
 **Research hub mirror:** https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/articles/consciousness-naturalized-a-falsifiable-substrate-agnostic-consciousness-theory-ai-biology  
 **Zenodo v1.1.0 DOI:** https://doi.org/10.5281/zenodo.24119682  
 **Zenodo all-versions DOI:** https://doi.org/10.5281/zenodo.24119681  
-**Website reading-edition revision date:** November 10, 2026  
+**Website reading-edition revision date:** December 10, 2026  
 **Consolidated WordPress history ZIP:** https://sweetrationalism.com/wp-content/uploads/2026/11/Consciousness_Naturalized_2115_WordPress_Reconstruction_History_2026-11-10_FINAL_CONSOLIDATED.zip
 **Zenodo status:** v1.1.0 remains the published deposit. Zenodo's documented 30-day minor file-correction window may permit updated files under the same DOI; substantive changes should receive a new version. No corrected Zenodo files have been deposited yet. See https://help.zenodo.org/docs/deposit/manage-files/#modify-files-after-publication.
 
@@ -50,3 +50,7 @@ The expected `sat` responses are countermodels within stipulated formal language
 Nathan explicitly authorized public preservation of the complete historical WordPress reconstruction. The private source-verification working ledger, private research conversation, correspondence, copied third-party PDFs, local tokens and credentials are not included. The author explicitly authorized public visibility and search indexing of this specific article on November 10, 2026; current WordPress SEO is `index,follow`. Do not generalize that authorization to other previously protected articles. No theme or plugin updates are authorized.
 
 When a claim fails, correct the specific dependent claim and propagate the change to the article, both repositories, public TXT diff, and subsequent Zenodo version. Do not silently rewrite an immutable DOI version or delete the older counterexample.
+
+## December 10 reading edition
+
+The current article is synchronized to WordPress. [Previous versions](https://github.com/nathansweet-sweetrationalism/consciousness-naturalized/commits/main/article.html) and [detailed revision records](https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/articles/consciousness-naturalized-a-falsifiable-substrate-agnostic-consciousness-theory-ai-biology/revision-notes) preserve the earlier wording. The Zenodo v1.1.0 record is unchanged; no new deposit or new empirical validation is claimed.

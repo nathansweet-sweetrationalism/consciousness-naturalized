@@ -35,5 +35,13 @@
   "consolidated_wordpress_history_file_size_bytes": 1484560,
   "consolidated_history_content_validation": "WordPress attachment 218725762 and canonical live article link verified; ZIP interior not independently extracted in this tool context",
   "public_revision_diff_url": "https://raw.githubusercontent.com/nathansweet-sweetrationalism/sweet-rationalism-research/main/articles/consciousness-naturalized-a-falsifiable-substrate-agnostic-consciousness-theory-ai-biology/public_revision_diff.txt",
-  "zenodo_status": "v1.1.0 published; updated reading edition and consolidated archive await authenticated Zenodo new-version deposit"
+  "zenodo_status": "v1.1.0 published; updated reading edition and consolidated archive await authenticated Zenodo new-version deposit",
+  "current_web_edition": {
+    "title": "Consciousness Naturalized: Testing a Substrate-Agnostic Theory of Consciousness",
+    "canonical_url": "https://sweetrationalism.com/articles/consciousness/consciousness-naturalized-a-falsifiable-substrate-agnostic-consciousness-theory-ai-biology/",
+    "modified_local": "2026-12-10T22:42:56",
+    "github_blob_sha": "56cdd25764c20fc295a3f5ed25cfe28fed0b4d6d",
+    "source": "Exact WordPress post_content; December 10 editorial and methodological revision",
+    "historical_doi_unchanged": true
+  }
 }
